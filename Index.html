@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ElitePixels | Luxury Web Design & Branding</title>
+  <meta name="description" content="ElitePixels - Premium web design, branding and digital experiences. Luxury black, gold and white designs.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="loader"><div class="spinner"></div></div>
+
+  <header class="navbar glass">
+    <div class="container">
+      <a href="#" class="logo">Elite<span>Pixels</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="theme-btn"><i class="fa-solid fa-moon"></i></button>
+      <div class="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <h1 class="fade-in">Crafting <span class="gold">Luxury</span> Digital Experiences</h1>
+      <p class="fade-in delay-1">We design premium websites and brands that convert. Black. Gold. Excellence.</p>
+      <div class="hero-btns fade-in delay-2">
+        <a href="#portfolio" class="btn btn-gold">View Work</a>
+        <a href="#contact" class="btn btn-outline">Get a Quote</a>
+      </div>
+    </div>
+    <div class="glass-orb"></div>
+  </section>
+
+  <section id="services" class="section">
+    <div class="container">
+      <h2 class="section-title">Our Services</h2>
+      <div class="grid-3">
+        <div class="card glass-card">
+          <i class="fa-solid fa-code"></i>
+          <h3>Web Design & Development</h3>
+          <p>Responsive, fast, luxury websites with glassmorphism and smooth animations.</p>
+        </div>
+        <div class="card glass-card">
+          <i class="fa-solid fa-palette"></i>
+          <h3>Brand Identity</h3>
+          <p>Logo, brand guidelines, and visual systems in black, gold, and white.</p>
+        </div>
+        <div class="card glass-card">
+          <i class="fa-solid fa-chart-line"></i>
+          <h3>Digital Strategy</h3>
+          <p>Conversion-focused landing pages and marketing assets for elite brands.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio" class="section dark-bg">
+    <div class="container">
+      <h2 class="section-title">Selected Work</h2>
+      <div class="grid-3 portfolio-grid">
+        <div class="portfolio-item"><img src="assets/images/project1.jpg" alt=""><div class="overlay"><h4>Luxury Brand Site</h4></div></div>
+        <div class="portfolio-item"><img src="assets/images/project2.jpg" alt=""><div class="overlay"><h4>E-commerce UI</h4></div></div>
+        <div class="portfolio-item"><img src="assets/images/project3.jpg" alt=""><div class="overlay"><h4>Portfolio Design</h4></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="section">
+    <div class="container">
+      <h2 class="section-title">Pricing</h2>
+      <div class="grid-3">
+        <div class="price-card glass-card">
+          <h3>Starter</h3>
+          <p class="price">$499</p>
+          <ul><li>5 Page Website</li><li>Responsive Design</li><li>Basic SEO</li></ul>
+          <a href="#contact" class="btn btn-outline">Choose</a>
+        </div>
+        <div class="price-card glass-card featured">
+          <h3>Elite</h3>
+          <p class="price">$1299</p>
+          <ul><li>10 Page Website</li><li>Custom Animations</li><li>Branding Kit</li><li>Priority Support</li></ul>
+          <a href="#contact" class="btn btn-gold">Choose</a>
+        </div>
+        <div class="price-card glass-card">
+          <h3>Premium</h3>
+          <p class="price">$2499</p>
+          <ul><li>Unlimited Pages</li><li>E-commerce</li><li>Advanced SEO</li><li>Maintenance</li></ul>
+          <a href="#contact" class="btn btn-outline">Choose</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="section dark-bg">
+    <div class="container">
+      <h2 class="section-title">Client Testimonials</h2>
+      <div class="testimonial-slider">
+        <div class="testimonial glass-card">
+          <p>"ElitePixels delivered a website that feels like luxury. Every detail is perfect."</p>
+          <h4>- Amina K.</h4>
+        </div>
+        <div class="testimonial glass-card">
+          <p>"Professional, fast, and stunning design. My brand has never looked better."</p>
+          <h4>- Yusuf M.</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title">Let's Work Together</h2>
+      <div class="contact-wrapper">
+        <form id="contact-form" class="glass-card">
+          <input type="text" name="name" placeholder="Your Name" required>
+          <input type="email" name="email" placeholder="Your Email" required>
+          <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn btn-gold">Send Message</button>
+          <p id="form-status"></p>
+        </form>
+        <div class="contact-info">
+          <p><i class="fa-solid fa-phone"></i> 0813 069 3920</p>
+          <p><i class="fa-solid fa-envelope"></i> sadiqalikura76@gmail.com</p>
+          <p><i class="fa-brands fa-tiktok"></i> @king_sadiq_maidu</p>
+          <p><i class="fa-brands fa-instagram"></i> @king_sadiq_maidu</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 ElitePixels. All Rights Reserved. Crafted with precision.</p>
+  </footer>
+
+  <a href="https://wa.me/2348130693920" class="whatsapp-float" target="_blank">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+                        </html>
